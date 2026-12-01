@@ -1,4 +1,4 @@
-# CN7031 (2026/27) – Big Data Analytics
+# CN7031 – Big Data Analytics
 
 This repository contains my practical work for **CN7031 – Big Data Analytics** at the **University of East London (UEL), Docklands Campus**.
 
